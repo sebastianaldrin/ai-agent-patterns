@@ -1,0 +1,13 @@
+{
+  "name": "agent-local-bridge-test-server",
+  "version": "0.1.0",
+  "description": "Minimal Socket.IO server for testing agent-local-bridge end to end",
+  "private": true,
+  "main": "test-server.js",
+  "scripts": {
+    "start": "node test-server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.4"
+  }
+}

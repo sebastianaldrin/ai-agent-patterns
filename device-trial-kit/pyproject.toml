@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "device-trial-kit"
+version = "0.1.0"
+description = "Device fingerprinting and server-bound free-tier keys for desktop apps. Stops the reinstall-to-reset-trial loop."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sebastian Aldrin" }]
+keywords = ["device", "fingerprint", "license", "trial", "freemium", "desktop"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/sebastianaldrin/ai-agent-patterns/tree/main/device-trial-kit"
+Repository = "https://github.com/sebastianaldrin/ai-agent-patterns"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/device_trial_kit"]

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "progressive-tools"
+version = "0.1.0"
+description = "Progressive tool selection for LLM agents: send a lightweight catalog, let the model pick a subset, then call with only those schemas. Cuts prompt tokens around 80 to 90 percent on tool-heavy agents."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sebastian Aldrin" }]
+keywords = ["llm", "tool-calling", "function-calling", "openai", "anthropic", "agents", "tokens"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+openai = ["openai>=1.0.0"]
+anthropic = ["anthropic>=0.18.0"]
+dev = ["pytest>=7.0", "pytest-asyncio>=0.21"]
+
+[project.urls]
+Homepage = "https://github.com/sebastianaldrin/ai-agent-patterns/tree/main/progressive-tools"
+Repository = "https://github.com/sebastianaldrin/ai-agent-patterns"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/progressive_tools"]
